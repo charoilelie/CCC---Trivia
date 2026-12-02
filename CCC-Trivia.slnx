@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CCC-Trivia/CCC-Trivia.csproj" />
+  <Project Path="ExampleSolution/ExampleSolution.csproj" />
+</Solution>
